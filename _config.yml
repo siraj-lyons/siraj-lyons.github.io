@@ -25,7 +25,7 @@ author:
   # Biographic information
   #avatar           : "profile.png"
   #avatar           : <embed src="{{ site.baseurl }}/images/profile_site.png"
-  avatar           : profile_site.png"
+  avatar           : profile_site.jpg"
   name             : "Siraj Lyons"
   pronouns         : # example: "she/her"  
   bio              : "PhD Candidate in Psychological Science at the University of Louisville"
