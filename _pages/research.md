@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Research"
-author_profile: false
+author_profile: true
 redirect_from: 
   - /research/
   - /research.html
