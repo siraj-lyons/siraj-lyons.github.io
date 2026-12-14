@@ -4,7 +4,7 @@ permalink: /research/
 title: "Research"
 author_profile: true
 redirect_from: 
-    - /research/
+    #- /research/
 ---
 
 ## Functional organization of brain network across mood states and within psychopathology 
