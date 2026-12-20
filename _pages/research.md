@@ -17,3 +17,7 @@ Attended information carries a monopoly for guiding thoughts, emotions, and beha
 ## Cognitive flexibility and stability
 
 Cognitive and stability are not static traits, but rather vary over time among individuals.  For instance, greater cognitive flexibility is adaptive in dynamic, volatile environments, but not in stable environments. Thus, it is possible that the "dynamic range" of cognitive flexibility across volatile and stable environments may contribute to psychopathology. Recent behavioral work has started to test this question investigating how people cognitively represent environments across varying levels of stability/volatility using computational methodologies. 
+
+## Individualized neuroimaging for clinical interventions in epilepsy
+
+Causes of pediatric epilepsy are occasionally idiosyncratic. An ongoing collaboration project is constructing an analytical pipeline integrating neuroimaging measures to identify potential targets for clinicians to target within cases of pediatric epilepsy. 
