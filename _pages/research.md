@@ -20,4 +20,4 @@ Cognitive and stability are not static traits, but rather vary over time among i
 
 ## Individualized neuroimaging for clinical interventions in epilepsy
 
-The underlying cause of pediatric epilepsy are occasionally idiosyncratic. An ongoing collaboration project is constructing an analytical pipeline integrating neuroimaging measures to identify potential targets for clinicians to target within cases of pediatric epilepsy. 
+The underlying cause of pediatric epilepsy is occasionally idiosyncratic. An ongoing collaboration project is constructing an analytical pipeline integrating neuroimaging measures to identify potential targets for clinicians to target within cases of pediatric epilepsy. 
